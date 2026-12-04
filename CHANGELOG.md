@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.1.0 (2026-12-04)
+
+Adds the transcription step.
+
+- `scripts/transcribe.py`: transcribes media files, or every file used on a
+  sequence, with a local engine (whisper.cpp, parakeet-mlx, or both merged) and
+  writes Adobe transcript JSON, readable text and an import list. Drops words
+  invented over digital silence and engine loops; checks every file against
+  Premiere's transcript format.
+- `panels/transcript-import/`: UXP panel that imports the transcripts onto the
+  clips in the open project, with a dry-run check, project snapshot, backup of
+  existing transcripts and restore. Generic build of a panel verified in
+  Premiere 26.5; this build itself is not yet run in Premiere (Unverified).
+- `references/transcription-setup.md`: engine installation and the workflow.
+- Added an MIT licence.
+
 ## 1.0.0 (2026-12-04)
 
 First release. Made by Kevin Luttman.

@@ -2,6 +2,10 @@
 
 Measured on an Apple-silicon laptop (M4 Max). Speeds will differ elsewhere.
 
+To just get transcripts onto clips, start with `transcription-setup.md` and
+`scripts/transcribe.py`. This file is the background: how the engines behave
+and what to do with the words afterwards.
+
 ## Local speech-to-text engines
 
 - **parakeet-mlx** (Python ≥ 3.10): `mlx-community/parakeet-tdt-0.6b-v2`

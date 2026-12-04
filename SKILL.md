@@ -1,14 +1,14 @@
 ---
 name: premiere-pro-automation
-description: Automate Adobe Premiere Pro from outside the UI by editing the saved .prproj file (gzipped XML) with Python, by scripting Premiere through a UXP panel, or both. Use when asked to batch-edit, duplicate, split, resize, relink, audit or build Premiere sequences; swap clips or graphics across many timelines; rewrite captions or caption fonts; copy effects or transitions; join through edits; cut selects or a paper edit into sequences; add stills, B-roll or music beds to timelines; or read anything out of a .prproj without opening Premiere. Includes optional setup for generated music and sound effects (ElevenLabs API or Higgsfield MCP).
+description: Automate Adobe Premiere Pro from outside the UI by editing the saved .prproj file (gzipped XML) with Python, by scripting Premiere through a UXP panel, or both. Use when asked to batch-edit, duplicate, split, resize, relink, audit or build Premiere sequences; swap clips or graphics across many timelines; rewrite captions or caption fonts; copy effects or transitions; join through edits; transcribe clips or sequences with a local speech engine and put the transcripts on the clips in Premiere; cut selects or a paper edit into sequences; add stills, B-roll or music beds to timelines; or read anything out of a .prproj without opening Premiere. Includes optional setup for generated music and sound effects (ElevenLabs API or Higgsfield MCP).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: Kevin Luttman
 ---
 
 # Premiere Pro automation
 
-Version 1.0.0 · Made by Kevin Luttman · kevin@casestudycreative.ca
+Version 1.1.0 · Made by Kevin Luttman · kevin@casestudycreative.ca
 
 Field-tested knowledge and tools for automating Adobe Premiere Pro 2026
 (verified on 26.5.x, UXP 9.3, macOS). Everything stated as fact here was checked
@@ -53,7 +53,7 @@ load a panel and look at the result.
 
 ## Bundled scripts
 
-All in `scripts/`, Python 3.9+, standard library only. Run any of them with
+All in `scripts/`, Python 3.9+, standard library only (`transcribe.py` also calls ffmpeg and a speech engine). Run any of them with
 `--help` for full usage.
 
 | Script | What it does |
@@ -67,6 +67,10 @@ All in `scripts/`, Python 3.9+, standard library only. Run any of them with
 | `join_through_edits.py` (+ `te_lib.py`) | Joins through edits on sequences matching a regex; can also apply one Essential Sound Dialogue preset. |
 | `gfx_text.py` | Reads the text of text graphics, including deduplicated ones. |
 | `relink_project.py` | Writes a copy of the project pointed at media on another drive or folder, optionally with different extensions. |
+| `transcribe.py` | Transcribes media files, or every file used on a sequence, with a local engine (Whisper, Parakeet or both) and writes Adobe transcript JSON plus an import list. Needs ffmpeg and an engine: see `references/transcription-setup.md`. |
+
+`panels/transcript-import/` is a UXP panel that imports those transcripts onto
+the clips in the open project (check, import with backup, restore).
 
 `templates/` holds two Premiere-written XML snippets (a default Motion component
 and a stereo clip-volume chain) for projects that contain no example to copy.
@@ -88,7 +92,8 @@ Read the one that matches the job before writing code.
 | `references/captions-and-text.md` | Caption text blobs, deduplication, hashes, fonts, text graphics |
 | `references/audio.md` | Clip volume, track mute, solo, Essential Sound, channel mapping, volume keyframes |
 | `references/uxp-api.md` | Verified UXP calls, transactions, import, metadata, building sequences, transcripts, the dev loop, known crashes |
-| `references/transcripts-and-sync.md` | Local speech-to-text engines, merging them, cutting on word times, paper edits, tightening, audio sync |
+| `references/transcription-setup.md` | **The transcription step.** Installing the engines, running `transcribe.py`, loading the import panel, what to check |
+| `references/transcripts-and-sync.md` | Engine behaviour in depth, merging engines, cutting on word times, paper edits, tightening, audio sync |
 | `references/resolve-round-trip.md` | Relinking a sequence to DaVinci Resolve renders, sizing, offsets, interpreted footage |
 | `references/driving-the-ui.md` | Computer-use gotchas in Premiere and UXP Developer Tool |
 | `references/optional-music-and-sfx.md` | **Optional.** Setting up ElevenLabs (API) or Higgsfield (MCP) for music beds and sound effects, and how generated audio gets onto a timeline |
@@ -135,3 +140,6 @@ asks for music, say so and point them to that file instead of failing silently.
 - The larger build tools described in the notes (selects to story sequences,
   overlays, UXP ingest and sync panels) are described as techniques, not
   bundled, in this version.
+- The transcript import panel is a generic build of a panel that was verified
+  in Premiere 26.5. This generic build has not yet been run in Premiere:
+  **Unverified**. Use its Check button and a two-clip test before a full run.
