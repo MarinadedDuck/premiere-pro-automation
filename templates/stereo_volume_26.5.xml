@@ -1,0 +1,283 @@
+<Template source="Premiere Pro 26.5 project (stereo clip, volume set)"><AudioFilterComponent ObjectID="27533" ClassID="d77a90a0-6c9e-44bf-9b20-de8c21168fe1" Version="4">
+		<AudioComponent Version="3">
+			<Component Version="7">
+				<Params Version="1">
+					<Param Index="0" ObjectRef="29922" />
+					<Param Index="1" ObjectRef="29923" />
+				</Params>
+				<ID>1</ID>
+				<Intrinsic>true</Intrinsic>
+			</Component>
+			<AudioChannelLayout>[{"channellabel":100},{"channellabel":101}]</AudioChannelLayout>
+			<AudioComponentType>0</AudioComponentType>
+			<FrameRate>5292000</FrameRate>
+			<ChannelType>1</ChannelType>
+		</AudioComponent>
+		<FilterPreset>0</FilterPreset>
+		<ChannelConfigData>{"in":[{"layout":[100,101],"name":"Stereo In","type":0}],"out":[{"layout":[100,101],"name":"Stereo Out","type":0}]}</ChannelConfigData>
+		<FilterMatchName>Internal Volume Stereo</FilterMatchName>
+		<FilterIndex>-1</FilterIndex>
+	</AudioFilterComponent>
+	<AudioComponentParam ObjectID="29922" ClassID="32657501-3aa4-445f-a49b-d09ecb9fa1ae" Version="10">
+		<IsTimeVarying>false</IsTimeVarying>
+		<Name>Mute</Name>
+		<RangeLocked>false</RangeLocked>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29923" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.163733303547,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.16373330354690552</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<Name>Level</Name>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioFilterComponent ObjectID="27534" ClassID="d77a90a0-6c9e-44bf-9b20-de8c21168fe1" Version="4">
+		<AudioComponent Version="3">
+			<Component Version="7">
+				<Params Version="1">
+					<Param Index="0" ObjectRef="29924" />
+					<Param Index="1" ObjectRef="29925" />
+					<Param Index="2" ObjectRef="29926" />
+					<Param Index="3" ObjectRef="29927" />
+					<Param Index="4" ObjectRef="29928" />
+					<Param Index="5" ObjectRef="29929" />
+					<Param Index="6" ObjectRef="29930" />
+					<Param Index="7" ObjectRef="29931" />
+					<Param Index="8" ObjectRef="29932" />
+					<Param Index="9" ObjectRef="29933" />
+					<Param Index="10" ObjectRef="29934" />
+					<Param Index="11" ObjectRef="29935" />
+					<Param Index="12" ObjectRef="29936" />
+					<Param Index="13" ObjectRef="29937" />
+					<Param Index="14" ObjectRef="29938" />
+					<Param Index="15" ObjectRef="29939" />
+					<Param Index="16" ObjectRef="29940" />
+					<Param Index="17" ObjectRef="29941" />
+					<Param Index="18" ObjectRef="29942" />
+					<Param Index="19" ObjectRef="29943" />
+					<Param Index="20" ObjectRef="29944" />
+					<Param Index="21" ObjectRef="29945" />
+					<Param Index="22" ObjectRef="29946" />
+					<Param Index="23" ObjectRef="29947" />
+					<Param Index="24" ObjectRef="29948" />
+					<Param Index="25" ObjectRef="29949" />
+					<Param Index="26" ObjectRef="29950" />
+					<Param Index="27" ObjectRef="29951" />
+					<Param Index="28" ObjectRef="29952" />
+					<Param Index="29" ObjectRef="29953" />
+					<Param Index="30" ObjectRef="29954" />
+					<Param Index="31" ObjectRef="29955" />
+					<Param Index="32" ObjectRef="29956" />
+				</Params>
+				<ID>2</ID>
+				<Intrinsic>true</Intrinsic>
+			</Component>
+			<AudioChannelLayout>[{"channellabel":100},{"channellabel":101}]</AudioChannelLayout>
+			<AudioComponentType>0</AudioComponentType>
+			<FrameRate>5292000</FrameRate>
+			<ChannelType>1</ChannelType>
+		</AudioComponent>
+		<FilterPreset>0</FilterPreset>
+		<ChannelConfigData>{"in":[{"layout":[100,101],"name":"Stereo In","type":0}],"out":[{"layout":[100,101],"name":"Stereo Out","type":0}]}</ChannelConfigData>
+		<FilterMatchName>Internal Channel Volume Stereo</FilterMatchName>
+		<FilterIndex>-1</FilterIndex>
+	</AudioFilterComponent>
+	<AudioComponentParam ObjectID="29924" ClassID="32657501-3aa4-445f-a49b-d09ecb9fa1ae" Version="10">
+		<IsTimeVarying>false</IsTimeVarying>
+		<Name>Bypass</Name>
+		<RangeLocked>false</RangeLocked>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29925" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<Name>Left</Name>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29926" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<Name>Right</Name>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29927" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29928" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29929" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29930" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29931" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29932" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29933" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29934" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29935" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29936" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29937" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29938" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29939" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29940" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29941" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29942" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29943" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29944" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29945" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29946" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29947" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29948" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29949" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29950" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29951" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29952" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29953" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29954" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29955" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	<AudioComponentParam ObjectID="29956" ClassID="a714635e-a628-4b27-9d59-77eba47dbc1a" Version="10">
+		<StartKeyframe>-91445760000000000,0.177827939391,0,0,0,0,0,0</StartKeyframe>
+		<CurrentValue>0.17782793939113617</CurrentValue>
+		<IsTimeVarying>false</IsTimeVarying>
+		<UnitsString>dB</UnitsString>
+	</AudioComponentParam>
+	</Template>
