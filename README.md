@@ -79,4 +79,4 @@ Questions, problems, or a job this doesn't cover: kevin@casestudycreative.ca.
 Include your Premiere version and, if you can, a copy of the project file
 (without media).
 
-© 2026 Kevin Luttman.
+© 2026 Kevin Luttman. Released under the MIT licence (see `LICENSE`).
