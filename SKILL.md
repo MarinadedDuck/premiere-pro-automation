@@ -2,13 +2,13 @@
 name: premiere-pro-automation
 description: Automate Adobe Premiere Pro from outside the UI by editing the saved .prproj file (gzipped XML) with Python, by scripting Premiere through a UXP panel, or both. Use when asked to batch-edit, duplicate, split, resize, relink, audit or build Premiere sequences; swap clips or graphics across many timelines; rewrite captions or caption fonts; copy effects or transitions; join through edits; transcribe clips or sequences with a local speech engine and put the transcripts on the clips in Premiere; cut selects or a paper edit into sequences; add stills, B-roll or music beds to timelines; or read anything out of a .prproj without opening Premiere. Includes optional setup for generated music and sound effects (ElevenLabs API or Higgsfield MCP).
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   author: Kevin Luttman
 ---
 
 # Premiere Pro automation
 
-Version 1.1.0 · Made by Kevin Luttman · kevin@casestudycreative.ca
+Version 1.1.1 · Made by Kevin Luttman · kevin@casestudycreative.ca
 
 Field-tested knowledge and tools for automating Adobe Premiere Pro 2026
 (verified on 26.5.x, UXP 9.3, macOS). Everything stated as fact here was checked
@@ -140,6 +140,7 @@ asks for music, say so and point them to that file instead of failing silently.
 - The larger build tools described in the notes (selects to story sequences,
   overlays, UXP ingest and sync panels) are described as techniques, not
   bundled, in this version.
-- The transcript import panel is a generic build of a panel that was verified
-  in Premiere 26.5. This generic build has not yet been run in Premiere:
-  **Unverified**. Use its Check button and a two-clip test before a full run.
+- The transcript import panel's Check and Import were verified in Premiere
+  2026 (words and times read back identical). Its backup-before-replace and
+  Restore paths have not been exercised in this build: **Unverified**. Use the
+  Check button and a two-clip test before a full run.

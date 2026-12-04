@@ -130,10 +130,14 @@ files that were transcribed. After relinking to another drive, rerun
 
 - Verified here: `transcribe.py` with Whisper, Parakeet and both, on files and
   on a project's sequence, with the output passing the format check.
-- **Unverified:** the import panel is a generic build of a panel that imported
-  transcripts in Premiere 26.5 (word counts and times read back identical).
-  This build has not itself been run in Premiere. Run Check and a two-clip
-  test first.
+- Verified in Premiere 2026: the panel's Load, Check and Import. Four clips
+  with no transcript were found by path, the project was saved and snapshotted,
+  and every word read back with identical times (0 ms difference), then the
+  project saved.
+- **Unverified:** backing up an existing transcript before replacing it, and
+  Restore backups. The test clips had no earlier transcript, so those paths did
+  not run. They are unchanged from a panel that did this in Premiere 26.5. Run
+  Check and a two-clip test first on a real project.
 - One speaker label ("Speaker") for everything: no speaker identification.
   See `transcripts-and-sync.md` for a mic-level method.
 - A clip holds one transcript. Importing replaces what was there (after the

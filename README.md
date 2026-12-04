@@ -1,6 +1,6 @@
 # Premiere Pro Automation: a skill for Claude
 
-**Version 1.1.0** · Made by Kevin Luttman · kevin@casestudycreative.ca
+**Version 1.1.1** · Made by Kevin Luttman · kevin@casestudycreative.ca
 
 A skill that teaches Claude how to automate Adobe Premiere Pro: batch edits
 across many sequences, splitting and duplicating timelines, swapping graphics,

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 (2026-12-04)
+
+- Transcript Import panel: Check and Import verified in Premiere 2026 (4 clips,
+  all words read back with identical times). Backup-before-replace and Restore
+  remain unverified. Panel text raised from 10px to 11px.
+
 ## 1.1.0 (2026-12-04)
 
 Adds the transcription step.
